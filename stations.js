@@ -76,7 +76,7 @@ const OTHER_OPERATOR_STATION_NAMES = {
   // 京急（泉岳寺から先、西馬込方面と反対側で直通）
   "odpt.Station:Keikyu.Main.Shinagawa": "品川",
   "odpt.Station:Keikyu.Main.KeikyuKamata": "京急蒲田",
-　"odpt.Station:Keikyu.Main.Kamioooka": "上大岡",
+　"odpt.Station:Keikyu.Main.Kamiooka": "上大岡",
 　"odpt.Station:Keikyu.Main.Yokohama": "横浜",
   "odpt.Station:Keikyu.Main.KanazawaBunko": "金沢文庫",
   "odpt.Station:Keikyu.Main.KanagawaShimmachi": "神奈川新町",
