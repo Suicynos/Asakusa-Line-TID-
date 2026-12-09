@@ -79,6 +79,7 @@ const OTHER_OPERATOR_STATION_NAMES = {
 　"odpt.Station:Keikyu.Main.Kamioooka": "上大岡",
 　"odpt.Station:Keikyu.Main.Yokohama": "横浜",
   "odpt.Station:Keikyu.Main.KanazawaBunko": "金沢文庫",
+  "odpt.Station:Keikyu.Main.KanagawaShimmachi": "神奈川新町",
   "odpt.Station:Keikyu.Main.Uraga": "浦賀",
   "odpt.Station:Keikyu.Kurihama.KeikyuKurihama": "京急久里浜",
   "odpt.Station:Keikyu.Zushi.ZushiHayama": "逗子・葉山",
